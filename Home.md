@@ -58,4 +58,11 @@ Update 2017. 1. 12.
 
 ## Done and Todo table
 
-WIP
+* Done: 완료된 작업
+* Todo/postponed: 요구사항이었으나 구현 불필요하다고 여겨져 구현 미뤄짐
+* Todo/Normal: 요구사항임
+* Todo/Urgent: 요구사항이며 구현 급함
+
+| Done | Todo/postponed | Todo/Normal | Todo/Urgent |
+| --- | --- | --- | --- |
+| A1.1(부분), B1, C1.1, C3.1 | A2, B4 | A1.2, B2, B3, C1.2, C2.1, C2.2, C4 | A1.1(부분), C3.2, C3.3, C5 |
