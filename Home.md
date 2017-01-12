@@ -56,13 +56,15 @@ Update 2017. 1. 12.
 4. target이 camera space를 벗어나는 경우 없애기 (`Assets/Scripts/TargetDisappear.cs`)
 5. Scoring and Timeout system (`Assets/Scripts/StateMgmtStageGlobal.cs`)
 
-## Done and Todo table
+## Done+Todo table
 
 * Done: 완료된 작업
 * Todo/postponed: 요구사항이었으나 구현 불필요하다고 여겨져 구현 미뤄짐
 * Todo/Normal: 요구사항임
 * Todo/Urgent: 요구사항이며 구현 급함
 
-| Done | Todo/postponed | Todo/Normal | Todo/Urgent |
-| --- | --- | --- | --- |
-| A1.1(부분), B1, C1.1, C3.1 | A2, B4 | A1.2, B2, B3, C1.2, C2.1, C2.2, C4 | A1.1(부분), C3.2, C3.3, C5 |
+| prefix | Done | Todo/postponed | Todo/Normal | Todo/Urgent |
+| --- | --- | --- | --- | --- |
+| A | A1.1(부분) |  | A1.2 | A1.1(부분) |
+| B | B1 | B4 | B2, B3 |  |
+| C | C1.1, C3.1 |  | C1.2, C2.1, C2.2, C4 | C3.2, C3.3, C5 |
