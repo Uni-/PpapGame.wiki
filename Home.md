@@ -59,11 +59,11 @@ Update 2017. 1. 12.
 ## Done+Todo table
 
 * Done: 완료된 작업
-* Todo/postponed: 요구사항이었으나 구현 불필요하다고 여겨져 구현 미뤄짐
+* Todo/Postponed: 요구사항이었으나 구현 불필요하다고 여겨져 구현 미뤄짐
 * Todo/Normal: 요구사항임
 * Todo/Urgent: 요구사항이며 구현 급함
 
-| prefix | Done | Todo/postponed | Todo/Normal | Todo/Urgent |
+| prefix | Done | Todo/Postponed | Todo/Normal | Todo/Urgent |
 | --- | --- | --- | --- | --- |
 | A | A1.1(부분) |  | A1.2 | A1.1(부분) |
 | B | B1 | B4 | B2, B3 |  |
