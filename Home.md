@@ -65,6 +65,6 @@ Update 2017. 1. 12.
 
 | prefix | Done | Todo/Postponed | Todo/Normal | Todo/Urgent |
 | --- | --- | --- | --- | --- |
-| A | A1.1(부분) |  | A1.2 | A1.1(부분) |
+| A | A1.1 |  | A1.2 |  |
 | B | B1 | B4 | B2, B3 |  |
-| C | C1.1, C3.1 |  | C1.2, C2.1, C2.2, C4 | C3.2, C3.3, C5 |
+| C | C1.1, C1.2, C3.1 |  | C2.1, C2.2, C4 | C3.2, C3.3, C5 |
