@@ -43,10 +43,12 @@ Update 2017. 1. 12.
 
 ### Tutorial 및 Stage 1 공통 시스템: prefix C
 
-1. 비주얼 리소스: P, Ap, Pap 구분되게 만들기
-    1. 기본 Sphere에 Material Shader 입히기
-    2. 적절한 모델과 텍스처 찾아 적용하고 테스트
-2. 어럴 리소스: 배경 및 사운드 이펙트
+1. 비주얼: P, Ap, Pap 구분되게 만들기
+    1. 리소스. 기본 Sphere에 Material Shader 입히기
+    2. 리소스. 적절한 모델과 텍스처 찾아 적용하고 테스트
+    3. 이펙트. 타깃 터치하면 사라지며 이펙트 적용하기
+    4. 드래그 트레일러 그리기
+2. 어럴: 배경 및 사운드 리소스
     1. Lh P, Lh ApP, Rh P, RhPapP, Lh+Rh PPapApP 각각 사운드 루프 쪼개기 (Stage 0 한정)
     2. "Uh" (Stage 0 한정)
 3. 각 target 잡기 판정에 대해 반응 구축하기
