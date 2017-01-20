@@ -56,7 +56,8 @@ Update 2017. 1. 12.
     2. 왼쪽 아래, 오른쪽 아래 가장자리에 손 상태 나타내는 이미지 리스트 구현하기 (from side to center)
     3. target object가 사라지거나, 특정 shader가 적용되면서 animate 되어야 함
 4. target이 camera space를 벗어나는 경우 없애기 (`Assets/Scripts/TargetDisappear.cs`)
-5. Scoring and Timeout system (`Assets/Scripts/StateMgmtStageGlobal.cs`)
+5. Scoring system (`Assets/Scripts/StateMgmtStageGlobal.cs`)
+6. Timeout system (`Assets/Scripts/StateMgmtStageGlobal.cs`)
 
 ## Done+Todo table
 
@@ -69,4 +70,4 @@ Update 2017. 1. 12.
 | --- | --- | --- | --- | --- |
 | A | A1.1 |  | A1.2 |  |
 | B | B1 | B4 | B2, B3 |  |
-| C | C1.1, C1.2, C3.1 |  | C2.1, C2.2, C4 | C3.2, C3.3, C5 |
+| C | C1.1, C1.2, C3.1, C5 |  | C2.1, C2.2, C4 | C3.2, C3.3, C1.3, C1.4, C6 |
